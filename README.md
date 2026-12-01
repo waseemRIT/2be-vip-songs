@@ -4,7 +4,7 @@ Ready-to-post English songs for Arabic speakers: 8 handmade material styles (22 
 
 | Series | Posts |
 |---|---|
-| [2Be Felt Songs](<2Be Felt Songs/>) | 11 |
+| [2Be Felt Songs](<2Be Felt Songs/>) | 13 |
 | [2Be Songs/Cardboard](<2Be Songs/Cardboard/>) | 22 |
 | [2Be Songs/Clay](<2Be Songs/Clay/>) | 22 |
 | [2Be Songs/Knitted](<2Be Songs/Knitted/>) | 22 |
