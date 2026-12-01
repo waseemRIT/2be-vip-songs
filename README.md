@@ -1,36 +1,33 @@
 # 2Be.vip — English Songs
 
-Ready-to-post English songs for Arabic speakers: 8 handmade material styles (22 songs each), the 2Be Felt Songs, and Word Reels (short 5-word vocabulary reels in the same 8 styles).
+Songs in 8 handmade styles, the Felt Songs, and short 5-word Word Reels.
 
-| Series | Posts |
-|---|---|
-| [2Be Felt Songs](<2Be Felt Songs/>) | 13 |
-| [2Be Songs/Cardboard](<2Be Songs/Cardboard/>) | 22 |
-| [2Be Songs/Clay](<2Be Songs/Clay/>) | 22 |
-| [2Be Songs/Knitted](<2Be Songs/Knitted/>) | 22 |
-| [2Be Songs/Low-Poly 3D](<2Be Songs/Low-Poly 3D/>) | 22 |
-| [2Be Songs/Marionette](<2Be Songs/Marionette/>) | 22 |
-| [2Be Songs/Origami](<2Be Songs/Origami/>) | 22 |
-| [2Be Songs/Papier-Mache](<2Be Songs/Papier-Mache/>) | 22 |
-| [2Be Songs/Wooden Toy](<2Be Songs/Wooden Toy/>) | 22 |
-| [Word Reels/Cardboard](<Word Reels/Cardboard/>) | 61 |
-| [Word Reels/Clay](<Word Reels/Clay/>) | 67 |
-| [Word Reels/Knitted](<Word Reels/Knitted/>) | 67 |
-| [Word Reels/Low-Poly 3D](<Word Reels/Low-Poly 3D/>) | 61 |
-| [Word Reels/Marionette](<Word Reels/Marionette/>) | 61 |
-| [Word Reels/Origami](<Word Reels/Origami/>) | 67 |
-| [Word Reels/Papier-Mache](<Word Reels/Papier-Mache/>) | 67 |
-| [Word Reels/Wooden Toy](<Word Reels/Wooden Toy/>) | 72 |
+← Back to the [2Be content menu](https://github.com/waseemRIT/2be-vip-content)
 
-## Word Reels
+| | Style | Posts |
+|---|---|---|
+| <img src="https://raw.githubusercontent.com/waseemRIT/2be-vip-content/main/samples/2be-songs.jpg" width="120"> | **[2Be Songs](<2Be Songs/>)**<br>English songs in 8 handmade material styles (22 songs each).<br><sub><a href="./2Be%20Songs/Cardboard">Cardboard</a> · <a href="./2Be%20Songs/Clay">Clay</a> · <a href="./2Be%20Songs/Knitted">Knitted</a> · <a href="./2Be%20Songs/Low-Poly%203D">Low-Poly 3D</a> · <a href="./2Be%20Songs/Marionette">Marionette</a> · <a href="./2Be%20Songs/Origami">Origami</a> · <a href="./2Be%20Songs/Papier-Mache">Papier-Mache</a> · <a href="./2Be%20Songs/Wooden%20Toy">Wooden Toy</a></sub> | 176 |
+| <img src="https://raw.githubusercontent.com/waseemRIT/2be-vip-content/main/samples/felt-songs.gif" width="120"> | **[2Be Felt Songs](<2Be Felt Songs/>)**<br>Kids' songs in a handmade felt style that teach English words with an Egyptian Arabic song. | 13 |
+| <img src="https://raw.githubusercontent.com/waseemRIT/2be-vip-content/main/samples/word-reels.gif" width="120"> | **[Word Reels](<Word Reels/>)**<br>Short reels with 5 English words and their pronunciation in Arabic letters, in 8 handmade styles (origami, clay, knitted, wooden toy, cardboard, marionette, low-poly 3D, papier-mache).<br><sub><a href="./Word%20Reels/Cardboard">Cardboard</a> · <a href="./Word%20Reels/Clay">Clay</a> · <a href="./Word%20Reels/Knitted">Knitted</a> · <a href="./Word%20Reels/Low-Poly%203D">Low-Poly 3D</a> · <a href="./Word%20Reels/Marionette">Marionette</a> · <a href="./Word%20Reels/Origami">Origami</a> · <a href="./Word%20Reels/Papier-Mache">Papier-Mache</a> · <a href="./Word%20Reels/Wooden%20Toy">Wooden Toy</a></sub> | 523 |
 
-523 short vocabulary reels (5 English words with Arabic meanings each) in 8 handmade styles. Each post folder `Word Reels/<Style>/EPnn <Topic>/` holds the video (`EPnn_<Topic>.mp4`), `cover.jpg` and `caption.txt`.
+Every post folder holds the video (`.mp4`) and a ready-to-paste `caption.txt` (some also have a `cover.jpg`). Click a file, then **Download**.
 
-## How to use
+Made for **[2Be.vip](https://www.2be.vip)**
 
-1. Open a series, then a post folder (e.g. `EP01 ...`).
-2. Each post folder holds the **video** (`.mp4`), the **cover** (`cover.jpg`, when one was made), slide images for slideshows, and a ready-to-paste **`caption.txt`**.
-3. To download a file: click it, then click the **Download** button (top right of the file view).
-4. Some posts have no cover or caption yet; write your own for those.
+---
 
-Made for **[2Be.vip](https://www.2be.vip)**.
+<div dir="rtl">
+
+# 2Be.vip — أغاني 2Be
+
+← [قائمة محتوى 2Be](https://github.com/waseemRIT/2be-vip-content)
+
+| | الأسلوب | المنشورات |
+|---|---|---|
+| <img src="https://raw.githubusercontent.com/waseemRIT/2be-vip-content/main/samples/2be-songs.jpg" width="120"> | **[أغاني 2Be](<2Be Songs/>)**<br>أغانٍ إنجليزية بـ 8 أساليب يدوية (22 أغنية لكل أسلوب). | 176 |
+| <img src="https://raw.githubusercontent.com/waseemRIT/2be-vip-content/main/samples/felt-songs.gif" width="120"> | **[أغاني 2Be باللباد](<2Be Felt Songs/>)**<br>أغاني أطفال بأسلوب اللباد المصنوع يدوياً، تعلّم كلمات إنجليزية من خلال أغنية بالعامية المصرية. | 13 |
+| <img src="https://raw.githubusercontent.com/waseemRIT/2be-vip-content/main/samples/word-reels.gif" width="120"> | **[ريلز الكلمات](<Word Reels/>)**<br>ريلز قصيرة فيها 5 كلمات إنجليزية مع نطقها بالحروف العربية، بـ 8 أساليب يدوية. | 523 |
+
+كل مجلد منشور فيه الفيديو (`.mp4`) وكابشن جاهز للنسخ `caption.txt`. اضغط على الملف ثم **Download**.
+
+</div>
