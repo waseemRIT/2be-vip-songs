@@ -8,7 +8,7 @@ Short reels with 5 English words and their pronunciation in Arabic letters, in 8
 
 </div>
 
-← [All English Songs](../) · [2Be content menu](https://github.com/waseemRIT/2be-vip-content)
+← [All Word Reels & Songs](../) · [2Be content menu](https://github.com/waseemRIT/2be-vip-content)
 
 | Style | Posts |
 |---|---|

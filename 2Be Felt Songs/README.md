@@ -8,7 +8,9 @@ Kids' songs in a handmade felt style that teach English words with an Egyptian A
 
 </div>
 
-← [All English Songs](../) · [2Be content menu](https://github.com/waseemRIT/2be-vip-content)
+← [All Word Reels & Songs](../) · [2Be content menu](https://github.com/waseemRIT/2be-vip-content)
+
+Older series, kept for reference. Not in use right now.
 
 **13 posts.**
 

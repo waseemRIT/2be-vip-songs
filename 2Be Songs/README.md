@@ -8,7 +8,9 @@ English songs in 8 handmade material styles (22 songs each).
 
 </div>
 
-← [All English Songs](../) · [2Be content menu](https://github.com/waseemRIT/2be-vip-content)
+← [All Word Reels & Songs](../) · [2Be content menu](https://github.com/waseemRIT/2be-vip-content)
+
+Older series, kept for reference. Not in use right now.
 
 | Style | Posts |
 |---|---|
